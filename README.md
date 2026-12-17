@@ -1,4 +1,4 @@
-This is the Admin dashnoard which shows existing users & admin drive which can be managed:
+This is the Admin dashboard which shows existing users & admin drive which can be managed:
 <img width="699" height="565" alt="Screenshot 2026-12-17 at 11 34 22 AM" src="https://github.com/user-attachments/assets/613909cc-d891-4547-914c-77db62817b8a" />
 
 Also, admin can set storage limit for users and also Reset password:
