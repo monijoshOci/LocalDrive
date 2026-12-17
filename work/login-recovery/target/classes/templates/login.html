@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"><head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sign in · Local Drive</title><link rel="stylesheet" href="/drive.css">
+</head><body>
+<header class="bar"><div class="bar-inner"><span class="brand"><span class="mark" aria-hidden="true"></span>Local Drive</span></div></header>
+<main class="login"><h1>Sign in</h1>
+  <p th:if="${param.expired}" role="alert" class="notice">Your sign-in form expired. Enter your username and password again.</p>
+  <p th:if="${param.error}" role="alert" class="alert">Check your username and password.</p>
+  <p th:if="${param.logout}" role="status" class="notice">You’ve signed out.</p>
+  <form th:action="@{/login}" method="post">
+    <label for="username">Username</label><input id="username" name="username" autocomplete="username" required autofocus>
+    <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required>
+    <button class="primary">Sign in</button>
+  </form>
+</main></body></html>

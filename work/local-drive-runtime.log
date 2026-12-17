@@ -1,0 +1,66 @@
+2026-12-14T16:34:51.880+05:30  INFO 7520 --- [Local Drive] [           main] drive.LocalDrive                         : Starting LocalDrive v1.0.0 using Java 25 with PID 7520 (LocalDrive/outputs/local-drive/target/local-drive.jar started by monicajoshi in LocalDrive)
+2026-12-14T16:34:51.882+05:30  INFO 7520 --- [Local Drive] [           main] drive.LocalDrive                         : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T16:34:52.287+05:30  INFO 7520 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8787 (http)
+2026-12-14T16:34:52.296+05:30  INFO 7520 --- [Local Drive] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T16:34:52.296+05:30  INFO 7520 --- [Local Drive] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-14T16:34:52.312+05:30  INFO 7520 --- [Local Drive] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 409 ms
+2026-12-14T16:34:52.831+05:30  INFO 7520 --- [Local Drive] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name accounts
+2026-12-14T16:34:52.981+05:30  INFO 7520 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8787 (http) with context path '/'
+2026-12-14T16:34:52.993+05:30  INFO 7520 --- [Local Drive] [           main] drive.LocalDrive                         : Started LocalDrive in 1.295 seconds (process running for 1.568)
+2026-12-14T16:35:01.668+05:30  INFO 7520 --- [Local Drive] [0.1-8787-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T16:35:01.668+05:30  INFO 7520 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T16:35:01.668+05:30  INFO 7520 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-14T16:37:36.866+05:30  INFO 7520 --- [Local Drive] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-14T16:37:36.871+05:30  INFO 7520 --- [Local Drive] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-14T16:37:48.820+05:30  INFO 7719 --- [Local Drive] [           main] drive.LocalDrive                         : Starting LocalDrive v1.0.0 using Java 25 with PID 7719 (LocalDrive/outputs/local-drive/target/local-drive.jar started by monicajoshi in LocalDrive)
+2026-12-14T16:37:48.822+05:30  INFO 7719 --- [Local Drive] [           main] drive.LocalDrive                         : No active profile set, falling back to 1 default profile: "default"
+2026-12-14T16:37:49.168+05:30  INFO 7719 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8787 (http)
+2026-12-14T16:37:49.174+05:30  INFO 7719 --- [Local Drive] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-14T16:37:49.174+05:30  INFO 7719 --- [Local Drive] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-14T16:37:49.183+05:30  INFO 7719 --- [Local Drive] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 342 ms
+2026-12-14T16:37:49.661+05:30  INFO 7719 --- [Local Drive] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name accounts
+2026-12-14T16:37:49.802+05:30  INFO 7719 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8787 (http) with context path '/'
+2026-12-14T16:37:49.811+05:30  INFO 7719 --- [Local Drive] [           main] drive.LocalDrive                         : Started LocalDrive in 1.124 seconds (process running for 1.311)
+2026-12-14T16:37:53.199+05:30  INFO 7719 --- [Local Drive] [0.1-8787-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-14T16:37:53.199+05:30  INFO 7719 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-14T16:37:53.200+05:30  INFO 7719 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-16T12:37:32.412+05:30  INFO 21087 --- [Local Drive] [           main] drive.LocalDrive                         : Starting LocalDrive v1.0.0 using Java 25 with PID 21087 (LocalDrive/outputs/local-drive/target/local-drive.jar started by monicajoshi in LocalDrive)
+2026-12-16T12:37:32.413+05:30  INFO 21087 --- [Local Drive] [           main] drive.LocalDrive                         : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T12:37:32.787+05:30  INFO 21087 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8787 (http)
+2026-12-16T12:37:32.794+05:30  INFO 21087 --- [Local Drive] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-16T12:37:32.794+05:30  INFO 21087 --- [Local Drive] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-16T12:37:32.804+05:30  INFO 21087 --- [Local Drive] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 369 ms
+2026-12-16T12:37:33.239+05:30  INFO 21087 --- [Local Drive] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name accounts
+2026-12-16T12:37:33.380+05:30  INFO 21087 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8787 (http) with context path '/'
+2026-12-16T12:37:33.393+05:30  INFO 21087 --- [Local Drive] [           main] drive.LocalDrive                         : Started LocalDrive in 1.132 seconds (process running for 1.386)
+2026-12-16T12:37:57.922+05:30  INFO 21087 --- [Local Drive] [0.1-8787-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-16T12:37:57.922+05:30  INFO 21087 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-16T12:37:57.923+05:30  INFO 21087 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-16T12:50:31.346+05:30  INFO 21087 --- [Local Drive] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-16T12:50:31.356+05:30  INFO 21087 --- [Local Drive] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-16T12:51:11.551+05:30  INFO 21710 --- [Local Drive] [           main] drive.LocalDrive                         : Starting LocalDrive v1.0.0 using Java 25 with PID 21710 (LocalDrive/outputs/local-drive/target/local-drive.jar started by monicajoshi in LocalDrive)
+2026-12-16T12:51:11.552+05:30  INFO 21710 --- [Local Drive] [           main] drive.LocalDrive                         : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T12:51:11.875+05:30  INFO 21710 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8787 (http)
+2026-12-16T12:51:11.881+05:30  INFO 21710 --- [Local Drive] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-16T12:51:11.881+05:30  INFO 21710 --- [Local Drive] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-16T12:51:11.889+05:30  INFO 21710 --- [Local Drive] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 321 ms
+2026-12-16T12:51:12.082+05:30  INFO 21710 --- [Local Drive] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name accounts
+2026-12-16T12:51:12.198+05:30  INFO 21710 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8787 (http) with context path '/'
+2026-12-16T12:51:12.206+05:30  INFO 21710 --- [Local Drive] [           main] drive.LocalDrive                         : Started LocalDrive in 0.783 seconds (process running for 0.937)
+2026-12-16T12:51:37.441+05:30  INFO 21710 --- [Local Drive] [0.1-8787-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-16T12:51:37.441+05:30  INFO 21710 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-16T12:51:37.442+05:30  INFO 21710 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-16T16:26:30.190+05:30  INFO 21710 --- [Local Drive] [ionShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-16T16:26:30.215+05:30  INFO 21710 --- [Local Drive] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-16T16:26:46.080+05:30  INFO 24317 --- [Local Drive] [           main] drive.LocalDrive                         : Starting LocalDrive v1.0.0 using Java 25 with PID 24317 (LocalDrive/outputs/local-drive/target/local-drive.jar started by monicajoshi in LocalDrive)
+2026-12-16T16:26:46.081+05:30  INFO 24317 --- [Local Drive] [           main] drive.LocalDrive                         : No active profile set, falling back to 1 default profile: "default"
+2026-12-16T16:26:46.452+05:30  INFO 24317 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8787 (http)
+2026-12-16T16:26:46.457+05:30  INFO 24317 --- [Local Drive] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-16T16:26:46.457+05:30  INFO 24317 --- [Local Drive] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-16T16:26:46.465+05:30  INFO 24317 --- [Local Drive] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 362 ms
+2026-12-16T16:26:46.658+05:30  INFO 24317 --- [Local Drive] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name accounts
+2026-12-16T16:26:46.778+05:30  INFO 24317 --- [Local Drive] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8787 (http) with context path '/'
+2026-12-16T16:26:46.785+05:30  INFO 24317 --- [Local Drive] [           main] drive.LocalDrive                         : Started LocalDrive in 0.839 seconds (process running for 1.034)
+2026-12-16T16:26:57.834+05:30  INFO 24317 --- [Local Drive] [0.1-8787-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-16T16:26:57.834+05:30  INFO 24317 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-16T16:26:57.834+05:30  INFO 24317 --- [Local Drive] [0.1-8787-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms

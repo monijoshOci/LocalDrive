@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin dashboard · Local Drive</title><link rel="stylesheet" href="/drive.css">
+</head>
+<body>
+<header th:fragment="header" class="bar"><div class="bar-inner">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>Local Drive</a>
+  <div class="account"><a href="/">My drive</a><span th:text="${viewer}"></span>
+    <form th:action="@{/logout}" method="post"><button class="quiet">Sign out</button></form>
+  </div>
+</div></header>
+<main class="workspace administration">
+  <div class="admin-heading">
+    <h1>Admin dashboard</h1>
+    <a class="primary" href="/admin/create">Create user</a>
+  </div>
+  <p th:if="${notice}" role="status" class="notice" th:text="${notice}"></p>
+  <section class="panel" aria-labelledby="accounts">
+    <div class="panel-title"><h2 id="accounts" th:text="|Users (${users.size()})|">Users</h2>
+      <span class="count" th:text="|${active} active · ${inactive} inactive · ${total} stored|"></span>
+    </div>
+    <table class="users">
+      <thead><tr><th scope="col">Username</th><th scope="col">Role</th><th scope="col">Status</th>
+        <th scope="col">Storage used</th><th scope="col">Limit</th><th scope="col"><span class="sr-only">Actions</span></th>
+      </tr></thead>
+      <tbody><tr th:each="user : ${users}">
+        <th scope="row"><span th:text="${user.username()}"></span>
+          <small th:if="${viewer == user.username()}">(you)</small></th>
+        <td data-label="Role" th:text="${user.admin() ? 'Admin' : 'User'}"></td>
+        <td data-label="Status"><span class="state" th:classappend="${user.active() ? 'active' : 'inactive'}"
+          th:text="${user.active() ? 'Active' : 'Inactive'}"></span></td>
+        <td data-label="Storage used"><div class="usage" th:classappend="${user.full() ? 'full' : ''}">
+          <span th:text="${user.usedLabel()}" th:title="|${user.used()} bytes|"></span>
+          <progress th:if="${user.quota() != null and user.quota() > 0}" th:value="${user.used()}"
+                    th:max="${user.quota()}" th:aria-label="|Storage used by ${user.username()}|"></progress>
+        </div></td>
+        <td data-label="Limit" th:text="${user.limitLabel()}"></td>
+        <td><a class="manage-link" th:href="@{/admin/users/{name}(name=${user.username()})}"
+               th:aria-label="|Manage ${user.username()}|">Manage</a></td>
+      </tr></tbody>
+    </table>
+  </section>
+</main>
+</body></html>

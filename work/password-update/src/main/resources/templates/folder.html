@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="|${current.label()} · Local Drive|">My drive · Local Drive</title>
+  <link rel="stylesheet" href="/drive.css">
+</head>
+<body>
+<header class="bar"><div class="bar-inner">
+  <a class="brand" href="/"><span class="mark" aria-hidden="true"></span>Local Drive</a>
+  <div class="account">
+    <a th:if="${account.admin()}" href="/admin">Admin dashboard</a>
+    <span th:text="${username}"></span>
+    <form th:action="@{/logout}" method="post"><button class="quiet">Sign out</button></form>
+  </div>
+</div></header>
+<main class="workspace">
+  <nav aria-label="Folder path" class="crumbs"><ol>
+    <li th:each="part : ${trail}">
+      <a th:if="${part.id() != current.id()}" th:href="@{/folders/{id}(id=${part.id()})}" th:text="${part.label()}"></a>
+      <span th:if="${part.id() == current.id()}" aria-current="page" th:text="${part.label()}"></span>
+    </li>
+  </ol></nav>
+  <h1 th:text="${current.label()}">My drive</h1>
+  <p role="status" class="notice" th:if="${uploaded}" th:text="|${uploaded} uploaded.|"></p>
+  <div class="layout">
+    <section aria-labelledby="contents" class="panel">
+      <div class="panel-title"><h2 id="contents">Folder contents</h2><span class="count" th:text="|${entries.size()} ${entries.size() == 1 ? 'item' : 'items'}|"></span></div>
+      <div class="empty" th:if="${entries.isEmpty()}"><span class="folder-icon" aria-hidden="true"></span><p>This folder is empty.</p></div>
+      <table th:unless="${entries.isEmpty()}">
+        <thead><tr><th scope="col">Name</th><th scope="col">Size</th><th scope="col">Added</th></tr></thead>
+        <tbody><tr th:each="entry : ${entries}">
+          <td><a class="item" th:href="${entry.isFolder() ? '/folders/' + entry.id() : '/files/' + entry.id()}">
+            <span th:class="${entry.isFolder() ? 'folder-icon' : 'file-icon'}" aria-hidden="true"></span>
+            <span class="sr-only" th:text="${entry.isFolder() ? 'Open folder ' : 'Download '}"></span><span th:text="${entry.name()}"></span>
+          </a></td>
+          <td th:text="${entry.isFolder() ? '—' : entry.sizeLabel()}"></td>
+          <td th:text="${entry.dateLabel()}"></td>
+        </tr></tbody>
+      </table>
+    </section>
+    <aside class="upload-card">
+      <h2>Upload a file</h2>
+      <p class="help" th:if="${account.quota() != null}"
+         th:text="|${account.usedLabel()} used · ${account.limitLabel()} limit|"></p>
+      <p class="alert" role="status" th:if="${account.full()}">Storage limit reached. Ask the administrator for more space.</p>
+      <form th:action="@{/folders/{id}/files(id=${current.id()})}" method="post" enctype="multipart/form-data">
+        <label for="file">File <small>Up to 100 MiB</small></label>
+        <input id="file" type="file" name="file" required>
+        <label for="subfolder">Subfolder <small>Optional</small></label>
+        <input id="subfolder" name="subfolder" type="text" placeholder="e.g. Receipts/2026" aria-describedby="folder-help">
+        <p id="folder-help" class="help">New folders are created on upload.</p>
+        <button class="primary" type="submit" th:disabled="${account.full()}">Upload file</button>
+      </form>
+    </aside>
+  </div>
+</main>
+</body></html>

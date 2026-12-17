@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title th:text="|Manage ${target.username()} · Local Drive|">Manage user</title><link rel="stylesheet" href="/drive.css">
+</head>
+<body>
+<header th:replace="~{admin :: header}"></header>
+<main class="workspace account-detail">
+  <a class="back" href="/admin">← Admin dashboard</a>
+  <div class="admin-heading"><h1 th:text="${target.username()}"></h1>
+    <span class="state" th:classappend="${target.active() ? 'active' : 'inactive'}" th:text="${target.active() ? 'Active' : 'Inactive'}"></span>
+  </div>
+  <p th:if="${notice}" role="status" class="notice" th:text="${notice}"></p>
+  <p th:if="${error}" role="alert" class="alert" th:text="${error}"></p>
+  <form class="panel settings" th:action="@{/admin/users/{name}/limit(name=${target.username()})}" method="post">
+    <h2>Storage</h2>
+    <p th:text="|${target.usedLabel()} used (${target.used()} bytes)|"></p>
+    <label for="limit">Storage limit (MiB)</label>
+    <input id="limit" type="number" min="0" max="8796093022207" name="limit" placeholder="Unlimited" th:value="${target.limitMiB()}" aria-describedby="limit-help">
+    <p class="help" id="limit-help">Leave blank for unlimited storage. Enter 0 to block uploads. Existing files stay available if you lower the limit.</p>
+    <button class="primary">Save limit</button>
+  </form>
+  <form class="panel settings" th:action="@{/admin/users/{name}/password(name=${target.username()})}" method="post">
+    <h2>Reset password</h2>
+    <p class="help">Resetting the password signs this account out on all browsers.</p>
+    <th:block th:if="${target.username() == viewer}">
+      <label for="currentPassword">Current password</label>
+      <input id="currentPassword" name="currentPassword" type="password" autocomplete="current-password" required>
+    </th:block>
+    <label for="password">New password <small>8–256 characters</small></label>
+    <input id="password" name="password" type="password" autocomplete="new-password" required minlength="8" maxlength="256">
+    <label for="confirmation">Confirm new password</label>
+    <input id="confirmation" name="confirmation" type="password" autocomplete="new-password" required minlength="8" maxlength="256">
+    <button class="primary">Reset password</button>
+  </form>
+  <form class="panel settings" th:if="${target.username() != viewer}"
+        th:action="@{/admin/users/{name}/status(name=${target.username()})}" method="post">
+    <h2>Account access</h2>
+    <p class="help" th:text="${target.active() ? 'Deactivating signs this user out and keeps their files for later.' : 'Reactivating restores access to this user’s files with their current password.'}"></p>
+    <input type="hidden" name="active" th:value="${!target.active()}">
+    <button class="primary" th:classappend="${target.active() ? 'danger' : ''}"
+            th:text="${target.active() ? 'Deactivate user' : 'Reactivate user'}"></button>
+  </form>
+</main>
+</body></html>

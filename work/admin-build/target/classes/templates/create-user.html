@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Create user · Local Drive</title><link rel="stylesheet" href="/drive.css">
+</head>
+<body>
+<header th:replace="~{admin :: header}"></header>
+<main class="workspace account-detail">
+  <a class="back" href="/admin">← Admin dashboard</a>
+  <h1>Create user</h1>
+  <p th:if="${error}" role="alert" class="alert" th:text="${error}"></p>
+  <form class="panel settings" th:action="@{/admin/users}" method="post">
+    <label for="username">Username</label>
+    <input id="username" name="username" required maxlength="64" th:value="${name}" autocomplete="off" autofocus>
+    <label for="password">Password <small>12–256 characters</small></label>
+    <input id="password" type="password" name="password" autocomplete="new-password" minlength="12" maxlength="256" required>
+    <label for="limit">Storage limit (MiB) <small>Optional</small></label>
+    <input id="limit" type="number" min="0" max="8796093022207" name="limit" placeholder="Unlimited" th:value="${limit}" aria-describedby="limit-help">
+    <p class="help" id="limit-help">Leave blank for unlimited storage. Enter 0 to block uploads.</p>
+    <div class="actions"><button class="primary">Create user</button><a class="back" href="/admin">Cancel</a></div>
+  </form>
+</main>
+</body></html>
